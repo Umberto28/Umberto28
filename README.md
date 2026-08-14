@@ -7,17 +7,17 @@
   <a href="mailto:umberto.gen28@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
----
+<br/><br/>
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 Computer Science graduate with hands-on experience in real-time system development using Unreal Engine 5 and C++, as well as full-stack engineering with Angular and C# across consulting and game production environments. I'm focusing on analytical thinking and writing clear, maintainable code.
 
 I'm genuinely passionate about video games and technology in general, and I enjoy challenging myself with new, interesting projects and game jams to improve my skills and better understand how things are built.
 
----
+<br/><br/>
 
-### 🛠️ Tech Stack & Tooling
+## 🛠️ Tech Stack & Tooling
 
 **Languages**
 
