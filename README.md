@@ -1,5 +1,5 @@
-<h1 align="center">Hi there, I'm Umberto Gentile 👋</h1>
-<h3 align="center">Junior Software Engineer • Real-Time Systems & Full-Stack Development</h3>
+<h1 align="center">Hi there, I'm Umberto 👋</h1>
+<h3 align="center">Junior Software Engineer | Real-Time Systems | Full-Stack Development</h3>
 
 <p align="center">
   <a href="https://umberto28.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white" /></a>
